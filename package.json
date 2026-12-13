@@ -1,0 +1,36 @@
+{
+  "name": "dsh-rexs-skin",
+  "version": "1.5.7",
+  "private": true,
+  "type": "module",
+  "description": "极简主题 — a flat, minimal appearance for DeepSeek Harness: square corners, no shadows or gradients, a distinct sidebar and main column, and a configurable accent line on the composer and message bubbles. Ships five light/dark palettes; the line can sit on the left, top, bottom, or be turned off.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "docs/preview.svg",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0"
+  }
+}

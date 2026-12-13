@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Minimal theme",
+    "description": "A flat, minimal appearance: square corners, no shadows or gradients, distinct sidebar and main column colors, and a configurable accent line on the composer and message bubbles. Ships five palettes with light and dark variants, and the line can sit on the left, top, bottom, or be turned off.",
+    "detail": "docs/DETAIL.md"
+  }
+}
